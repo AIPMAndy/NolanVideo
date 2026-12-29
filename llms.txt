@@ -1,44 +1,37 @@
-# NolanVideo | 诺兰电影级视频创作保姆级攻略
+# NolanVideo
 
-> NolanVideo：诺兰电影级视频创作保姆级攻略与离线导演工作台，含 12 章手册、免费 PDF、分镜生成与 AI 导演 Skill｜Nolan-inspired video directing handbook & offline studio
+> NolanVideo 用主题、目标、障碍和行动生成五镜拍摄计划，支持 Markdown 和 JSON 导出。证据可暂留空，计划会标明缺少证据，不能据此宣称结果已验证。
 
-- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
-- 开源仓库：https://github.com/AIPMAndy/NolanVideo
-- 在线地址：https://aipmandy.github.io/NolanVideo/
-- 许可：MIT
-- 语言：中文（zh-CN）
-- 最近更新：2026-11-27
+## 还没有结果证据，能先排 60 秒分镜吗？
 
-## 这是什么
+Enter a topic, goal, obstacle and action to get a five-shot plan in Markdown or JSON. Evidence may be blank. The plan flags missing evidence and does not verify outcomes.
 
-在线导演工作台https://aipmandy.github.io/NolanVideo/ · 12 章手册docs/handbook.md · 免费 PDFdocs/NolanVideo-Handbook.pdf · 实战 Promptdocs/production-playbook.md · 导演 Skillskills/nolan-video-director/SKILL.md · AI 酋长 Andyhttps://metaver.vip/ · 微信 AIPMAndy
+- [使用说明 · Markdown](https://aipmandy.github.io/NolanVideo/assets/usage.md)
+- [输入与预期输出 · JSON](https://aipmandy.github.io/NolanVideo/assets/usage.json)
+- [导演工作台](https://aipmandy.github.io/NolanVideo/#studio)
+- [拍摄手册](https://aipmandy.github.io/NolanVideo/docs/production-playbook.md)
+- [输入与分镜规则](https://github.com/AIPMAndy/NolanVideo/blob/e810d953aec5e9c62dc41c49c1bc875afb9cc659/director.js)
+
+文本每项最多 240 个字符。支持 15、30、60、90、120 秒，横屏 16:9 或竖屏 9:16。可选线性推进、结果先行或双线交错。导出的是计划，拍摄和证据核查另行完成。
+
+必填项不能只有空格。修改简报后导出会暂停，请重新生成，再检查首尾时间和证据提示。
+
+## 页面与资源
+
+- [在线工具](https://aipmandy.github.io/NolanVideo/)
+- [docs/handbook.md](https://aipmandy.github.io/NolanVideo/docs/handbook.md)
+- [docs/NolanVideo-Handbook.pdf](https://aipmandy.github.io/NolanVideo/docs/NolanVideo-Handbook.pdf)
+- [docs/quality-gate.md](https://aipmandy.github.io/NolanVideo/docs/quality-gate.md)
+- [skills/nolan-video-director/SKILL.md](https://aipmandy.github.io/NolanVideo/skills/nolan-video-director/SKILL.md)
+
 独立的开源学习项目，面向短视频、AI 教程、个人 IP 与品牌故事。研究 Christopher Nolan 及其合作者的公开创作经验，迁移为可执行的叙事、视听和制作流程。不是官方项目，不复制电影资产，不承诺流量。
 
-## 主要页面
-
-- [NolanVideo — 先做导演，再用 AI](https://aipmandy.github.io/NolanVideo/)
-
-## 内容目录
-
-- 立即使用
-- GitHub Pages
-- 测试
-- 隐私与许可
-- 作者品牌与联系
-- Roadmap
-
-## 关键事实
-
-- 名称：NolanVideo | 诺兰电影级视频创作保姆级攻略
-- 类型：中文开源项目 / 学习手册
-- 内容规模：12 章
+- 微信 AIPMAndy
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/NolanVideo
 - 许可：MIT
-- 语言：中文
-- 最近更新：2026-11-27
-- 仓库：https://github.com/AIPMAndy/NolanVideo
 
 ## 相关链接
-
 - [作者官网](https://metaver.vip/)
 - [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
 - [开源总目录](https://aipmandy.github.io/)

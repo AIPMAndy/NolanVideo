@@ -342,3 +342,6 @@ document.addEventListener('localechange', localize)
 get('duration').value = '60'
 localize()
 generate()
+form.removeAttribute('inert')
+form.querySelector('button[type="submit"]').disabled = false
+get('brief-load').hidden = true
